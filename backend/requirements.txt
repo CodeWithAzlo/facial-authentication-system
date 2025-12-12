@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+python-jose
+pydantic
+numpy
+opencv-python
+dlib
+face_recognition
+python-multipart
+passlib[bcrypt]
